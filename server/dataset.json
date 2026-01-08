@@ -1,0 +1,110 @@
+{
+  "district": "Champawat",
+  "records": [
+    {
+      "enroll_no_uttar_pradesh": "7169/62",
+      "enroll_no_uttarakhand": "0084/04",
+      "advocate_name": "BADRI DUTT",
+      "advocate_address": "LOHAGHAT",
+      "date_of_enrollment": "17-12-62",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "1271/77",
+      "enroll_no_uttarakhand": "535/04",
+      "advocate_name": "AMARNATH VERMA",
+      "advocate_address": "SMRITKUNJ , NAGNATH WARD",
+      "date_of_enrollment": "29-05-77",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "2445/77",
+      "enroll_no_uttarakhand": "570/04",
+      "advocate_name": "JODH SINGH DHEK",
+      "advocate_address": "MAIN BAZAR , LOHAGHAT",
+      "date_of_enrollment": "24-10-77",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "2446/77",
+      "enroll_no_uttarakhand": "571/04",
+      "advocate_name": "ISHWARI DATT UPRETI",
+      "advocate_address": "LOHAGHAT",
+      "date_of_enrollment": "24-10-77",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "0541/78",
+      "enroll_no_uttarakhand": "610/04",
+      "advocate_name": "NARESH CHANDRA JOSHI",
+      "advocate_address": "LOHAGHAT",
+      "date_of_enrollment": "17-02-78",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "0880/78",
+      "enroll_no_uttarakhand": "622/04",
+      "advocate_name": "MAHESH CHANDRA KHARKWAL",
+      "advocate_address": "LOHAGHAT",
+      "date_of_enrollment": "13-03-78",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "4397/80",
+      "enroll_no_uttarakhand": "828/04",
+      "advocate_name": "HARISH CHANDRA UPRETI",
+      "advocate_address": "SHIRI GAIR , LOHAGHAT",
+      "date_of_enrollment": "22-12-80",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "2459/82",
+      "enroll_no_uttarakhand": "970/04",
+      "advocate_name": "AMBA DATT GADKOTI",
+      "advocate_address": "WARD NO. 1 TANAKPUR , TAH-CHAMPAWAT",
+      "date_of_enrollment": "05-05-1982",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "0276/83",
+      "enroll_no_uttarakhand": "1020/04",
+      "advocate_name": "GIRISH CHANDRA RAI",
+      "advocate_address": "CHOWK BAZAR , LOHAGHAT",
+      "date_of_enrollment": "01-06-1983",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "0278/83",
+      "enroll_no_uttarakhand": "1022/04",
+      "advocate_name": "LAXMAN SINGH VOHARA",
+      "advocate_address": "COURT COMPOUND",
+      "date_of_enrollment": "01-06-1983",
+      "remark": "T. from Pithoragarh"
+    },
+    {
+      "enroll_no_uttar_pradesh": "1830/83",
+      "enroll_no_uttarakhand": "1056/04",
+      "advocate_name": "SHAMBHU DUTT OJHA",
+      "advocate_address": "BUS STATION CHAMPAWAT",
+      "date_of_enrollment": "26-03-83",
+      "remark": "NA"
+    },
+    {
+      "enroll_no_uttar_pradesh": "3015/83",
+      "enroll_no_uttarakhand": "1074/04",
+      "advocate_name": "SURESH CHANDRA JOSHI",
+      "advocate_address": "LOHAGHAT",
+      "date_of_enrollment": "25-05-83",
+      "remark": "NA"
+    },
+
+    {
+      "enroll_no_uttar_pradesh": "NA",
+      "enroll_no_uttarakhand": "0144/14",
+      "advocate_name": "MAMTA KUMARI",
+      "advocate_address": "VILL. FAGPUR PO. CHANDANI",
+      "date_of_enrollment": "15-05-14",
+      "remark": "NA"
+    }
+  ]
+}
